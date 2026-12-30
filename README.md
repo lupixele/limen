@@ -1,12 +1,5 @@
 # Limen — Tourism Management Agent
 
-## Live Demo
-[Open the live demo](https://documents-interfaces-atomic-calls.trycloudflare.com)
-
-> **Important Notice:** The live demo above is hosted via a Cloudflare Quick Tunnel attached to a live running local workbench instance. The Quick Tunnel URL is temporary and active while the host PC remains powered and online.
-
----
-
 **Problem Statement:** PS-10 — Tourism Management Agent  
 **Target City:** Visakhapatnam, India (`Asia/Kolkata`)  
 **Product Specification:** Complete Autonomous Tourism Decision, Municipal Operations & Replanning Platform  
